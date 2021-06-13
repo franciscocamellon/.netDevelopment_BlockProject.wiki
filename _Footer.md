@@ -2,3 +2,4 @@
 ![GitHub](https://img.shields.io/github/license/franciscocamellon/.netDevelopment_BlockProject)
 ![GitHub Repo stars](https://img.shields.io/github/stars/franciscocamellon/.netDevelopment_BlockProject?style=social)
 ![GitHub last commit](https://img.shields.io/github/last-commit/franciscocamellon/.netDevelopment_BlockProject)
+![GitHub contributors](https://img.shields.io/github/contributors/franciscocamellon/.netDevelopment_BlockProject)
