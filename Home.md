@@ -2,4 +2,8 @@
 
 ---
 
-<h2 align="center">CURSO DE ENGENHARIA DE SOFTWARES<br>Desenvolvimento .NET</h2>
+## Curso de Engenharia de Softwares
+
+### Projeto de Bloco - Desenvolvimento .Net
+
+    DEVs Network
