@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/franciscocamellon/.netDevelopment_BlockProject/wiki/images/infnet-banner.png" /></p>
+<p align="center"><img src="https://github.com/franciscocamellon/.netDevelopment_BlockProject/wiki/images/infnet-banner.svg" /></p>
 
 ---
 
