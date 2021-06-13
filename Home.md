@@ -2,6 +2,4 @@
 
 ---
 
-<h1 align="center"> INSTITUTO INFNET <br>
-ESCOLA SUPERIOR DA TECNOLOGIA DA INFORMAÇÃO<br>
-CURSO DE ENGENHARIA DE SOFTWARES</h1>
+<h2 align="center">CURSO DE ENGENHARIA DE SOFTWARES<br>Desenvolvimento .NET</h2>
