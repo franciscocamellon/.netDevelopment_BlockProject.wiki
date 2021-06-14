@@ -21,9 +21,8 @@
 </p>
 
 
-| Autor | Professor |
-|:-------------------:|:---------------:|
-|<sub><b>Francisco Camello</b></sub></a><br />|<sub><b>Júlio César Guimarães</b></sub></a><br>|
-|<a href="https://github.com/franciscocamellon"> <img style="border-radius: 50%;" src="https://avatars.githubusercontent.com/u/38926687?v=4" width="100" height="100" alt="@franciscocamellon"/> <br />| <a href="https://github.com/jcguimaraesnet"> <img style="border-radius: 50%;" src="https://avatars.githubusercontent.com/u/16477330?v=4" width="100" height="100"/>
- <br />|
+| Autor | |Professor |
+|:-------------------:|---|:---------------:|
+|<a href="https://github.com/franciscocamellon"> <img style="border-radius: 50%;" src="https://avatars.githubusercontent.com/u/38926687?v=4" width="100" height="100" alt="@franciscocamellon"/> <br />||<a href="https://github.com/jcguimaraesnet"> <img style="border-radius: 50%;" src="https://avatars.githubusercontent.com/u/16477330?v=4" width="100" height="100"/> <br />|
+|<b>Francisco Camello</b>||<b>Júlio César Guimarães</b>|
  
