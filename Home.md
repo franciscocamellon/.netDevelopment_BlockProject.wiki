@@ -4,7 +4,7 @@
 
 <p align="center">
 <h2 align="center">DEVs Network</h2>
-<h4 align="center">DEVs Network</h4>
+<h4 align="center">Uma rede social para desenvolvedores de aplicativos mobile.</h4>
 
 ![GitHub Repo stars](https://img.shields.io/github/stars/franciscocamellon/.netDevelopment_BlockProject?style=social)
 ![GitHub repo size](https://img.shields.io/github/repo-size/franciscocamellon/.netDevelopment_BlockProject)
@@ -17,7 +17,6 @@
 
 ---
 ## Curso de Engenharia de Softwares
-
 ### Projeto de Bloco - Desenvolvimento .Net
 
 
