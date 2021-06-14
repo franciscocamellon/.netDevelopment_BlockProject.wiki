@@ -2,14 +2,9 @@
 
 ---
 
-## Curso de Engenharia de Softwares
-
-### Projeto de Bloco - Desenvolvimento .Net
-
 <p align="center">
 <h2 align="center">DEVs Network</h2>
-
-
+<h4 align="center">DEVs Network</h4>
 
 ![GitHub Repo stars](https://img.shields.io/github/stars/franciscocamellon/.netDevelopment_BlockProject?style=social)
 ![GitHub repo size](https://img.shields.io/github/repo-size/franciscocamellon/.netDevelopment_BlockProject)
@@ -20,9 +15,18 @@
 
 </p>
 
+---
+## Curso de Engenharia de Softwares
 
-| Autor | |Professor |
-|:-------------------:|---|:---------------:|
-|<a href="https://github.com/franciscocamellon"> <img style="border-radius: 50%;" src="https://avatars.githubusercontent.com/u/38926687?v=4" width="100" height="100" alt="@franciscocamellon"/> <br />||<a href="https://github.com/jcguimaraesnet"> <img style="border-radius: 50%;" src="https://avatars.githubusercontent.com/u/16477330?v=4" width="100" height="100"/> <br />|
-|<b>Francisco Camello</b>||<b>Júlio César Guimarães</b>|
- 
+### Projeto de Bloco - Desenvolvimento .Net
+
+
+---
+
+<a href="https://github.com/franciscocamellon">
+ <img style="border-radius: 50%;" src="https://avatars.githubusercontent.com/u/38926687?v=4" width="100px;" alt=""/>
+ <br /><p>
+ <b>Autor: Francisco Camello</b></a> 
+
+
+[![Linkedin Badge](https://img.shields.io/badge/-Francisco-blue?style=flat-square&logo=Linkedin&logoColor=white&link=www.linkedin.com/in/franciscocamellon/)](www.linkedin.com/in/franciscocamellon/)  [![Gmail Badge](https://img.shields.io/badge/-franciscocamellon@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:franciscocamellon@gmail.com)](mailto:franciscocamellon@gmail.com)
