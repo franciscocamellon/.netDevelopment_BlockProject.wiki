@@ -1,4 +1,4 @@
-## 1.3	- Requisitos de usuário.  
+## 3	- Requisitos de usuário.  
 *  ### R01 - Criar perfil na rede social - Dev/Empresa  
 
    O perfil é a parte primária dessa rede social. Aqui serão requisitadas informações cadastrais de contato e de tipo de usuário (Dev ou Empresa).  
