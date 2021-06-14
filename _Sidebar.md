@@ -12,6 +12,7 @@
    * [R08 - Criar e deletar demanda por profissional](https://github.com/franciscocamellon/.netDevelopment_BlockProject/wiki/Teste-de-performance-01#r08---criar-e-deletar-demanda-por-profissional---empresa)
    * [R09 - Criar processos seletivos](https://github.com/franciscocamellon/.netDevelopment_BlockProject/wiki/Teste-de-performance-01#r09---criar-processos-seletivos---empresa)
    * [R10 - Contatar o desenvolvedor via conferencia web](https://github.com/franciscocamellon/.netDevelopment_BlockProject/wiki/Teste-de-performance-01#r10---contatar-o-desenvolvedor-via-conferencia-web---empresa)
+   * [Metodologia CMMI](https://github.com/franciscocamellon/.netDevelopment_BlockProject/blob/master/tp01/CMMI.md)
 ### [4-Requisitos de sistema](https://github.com/franciscocamellon/.netDevelopment_BlockProject/wiki/Teste-de-Performance-03)
    * [R01 - Criar perfil na rede social](https://github.com/franciscocamellon/.netDevelopment_BlockProject/wiki/Teste-de-performance-01#r01---criar-perfil-na-rede-social---devempresa)  
    * [R02 - Organizar e gerenciar seu portifólio](https://github.com/franciscocamellon/.netDevelopment_BlockProject/wiki/Teste-de-performance-01#r02---organizar-e-gerenciar-seu-portif%C3%B3lio---dev)  
