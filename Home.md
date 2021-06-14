@@ -9,8 +9,9 @@
 ![GitHub Repo stars](https://img.shields.io/github/stars/franciscocamellon/.netDevelopment_BlockProject?style=social)
 ![GitHub repo size](https://img.shields.io/github/repo-size/franciscocamellon/.netDevelopment_BlockProject)
 ![GitHub contributors](https://img.shields.io/github/contributors/franciscocamellon/.netDevelopment_BlockProject)
-![GitHub last commit](https://img.shields.io/github/last-commit/franciscocamellon/.netDevelopment_BlockProject)
 ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/franciscocamellon/.netDevelopment_BlockProject/master?label=last%20commit%20on%20master)
+![GitHub last commit (branch)](https://img.shields.io/github/last-commit/franciscocamellon/.netDevelopment_BlockProject/tp02?label=last%20commit%20on%20tp02)
+![GitHub last commit (branch)](https://img.shields.io/github/last-commit/franciscocamellon/.netDevelopment_BlockProject/tp03?label=last%20commit%20on%20tp03)
 ![GitHub](https://img.shields.io/github/license/franciscocamellon/.netDevelopment_BlockProject)
 
 </p>
@@ -23,7 +24,7 @@
 ---
 
 <a href="https://github.com/franciscocamellon">
- <img style="border-radius: 50%;" src="https://avatars.githubusercontent.com/u/38926687?v=4" width="100px;" alt=""/>
+ <img style="border-radius:50%;" src="https://avatars.githubusercontent.com/u/38926687?v=4" width="100px;" alt=""/>
  <br /><p>
  <b>Autor: Francisco Camello</b></a> 
 
